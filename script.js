@@ -81,7 +81,7 @@ const scenes = [
         margin-top:50px;
         font-size:1rem;
         letter-spacing:5px;
-        color:#00d4ff;
+        color:#0006b3;
         ">
         THE JOURNEY BEGINS
         </div>
