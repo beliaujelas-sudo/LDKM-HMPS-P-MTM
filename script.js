@@ -19,6 +19,10 @@ text:"LOADING VISIONARY MODULE..."
 },
 
 {
+text:"ACTIVATING CHANGE MAKER PROTOCOL..."
+},
+
+{
 text:"SEARCHING FOR FUTURE LEADERS..."
 },
 
@@ -28,6 +32,10 @@ text:"CANDIDATE FOUND."
 
 {
 text:"MAYBE IT'S YOU."
+},
+
+{
+text:"ARE YOU READY?."
 },
 
 {
