@@ -3,6 +3,10 @@ const screen = document.getElementById('screen');
 const scenes = [
 
 {
+text:" "
+},
+
+{
 text:"INITIALIZING LEADERSHIP SYSTEM..."
 },
 
@@ -35,7 +39,7 @@ text:"MAYBE IT'S YOU."
 },
 
 {
-text:"ARE YOU READY?."
+text:"ARE YOU READY?"
 },
 
 {
